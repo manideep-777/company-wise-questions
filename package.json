@@ -6,12 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "upload-data": "node scripts/upload_to_supabase.js"
   },
   "dependencies": {
+    "dotenv": "^17.4.2",
+    "@supabase/ssr": "^0.8.0",
     "next": "16.2.9",
     "react": "19.2.4",
     "react-dom": "19.2.4"
+  },
+  "optionalDependencies": {
+    "@supabase/supabase-js": "^2.108.2",
+    "csv-parse": "^5.6.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
